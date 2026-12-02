@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Nino Image Search</title>
+    <language>tr</language>
+    <item>
+      <title>Sürüm 1.0.1</title>
+      <pubDate>Wed, 02 Dec 2026 14:28:13 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Benzer görsel arama, Türkçe/İngilizce yazarak ve renge göre arama</li><li>Yapay zekâ etiketleri, elle etiket ekleme, dosya ve klasör adından etiketler</li><li>Büyük görüntüleyici: yan yana karşılaştırma, oklarla gezinme, Birlikte Aç, Kopyala</li><li>Otomatik güncelleme, Türkçe ve İngilizce arayüz, Intel ve Apple Silicon desteği</li><li>Similar image search, text and color search in English or Turkish</li><li>AI tags, custom tags, tags from file and folder names</li><li>Large viewer with side-by-side comparison, keyboard navigation, Open With, Copy</li><li>Automatic updates, English and Turkish interface, Intel and Apple Silicon support</li></ul>]]></description>
+      <enclosure url="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.1/NinoImageSearch-1.0.1.zip" type="application/octet-stream" sparkle:edSignature="M9D2KVWQm5AHC8k5XRMh7RZZ95JKE8Q+XHkYagWn75CNo2teh1nCEgfRyIdETybAyDxtJS9EK92jPDQVxiS4Bg==" length="188425590" />
+    </item>
+  </channel>
+</rss>
