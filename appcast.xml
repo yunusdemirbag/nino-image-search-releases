@@ -4,6 +4,15 @@
     <title>Nino Image Search</title>
     <language>tr</language>
     <item>
+      <title>Sürüm 1.0.2</title>
+      <pubDate>Wed, 02 Dec 2026 17:42:52 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Panodaki görselle arama: ekran görüntüsü veya kopyalanan görseli ⌘V ile yapıştırın, benzerleri bulunsun.</li><li>Search with a copied image: paste a screenshot or copied image with ⌘V to find similar ones.</li></ul>]]></description>
+      <enclosure url="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.2/NinoImageSearch-1.0.2.zip" type="application/octet-stream" sparkle:edSignature="wbP2wjsP6z3KYkKiwxpSUNf30qdxLrK4AVSgY/vDj+BLaXpucTh4dnt9j+D0B9EhYXAOrLVWkH/qq591GWujBQ==" length="188429211" />
+    </item>
+    <item>
       <title>Sürüm 1.0.1</title>
       <pubDate>Wed, 02 Dec 2026 14:28:13 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
