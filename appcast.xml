@@ -4,6 +4,15 @@
     <title>Nino Image Search</title>
     <language>tr</language>
     <item>
+      <title>Sürüm 1.0.3</title>
+      <pubDate>Sat, 05 Dec 2026 20:45:16 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Daha güvenilir dizin: disk takılı değilken kayıtlar ve etiketler korunur.</li><li>Daha isabetli arama: Türkçe ekler, sayılı dosya adları ve tam ifadeler.</li><li>Kopya Görseller artık kenar çubuğunda ve menüde (⇧⌘D); ⌘A ile tümünü seçme.</li><li>Büyük kitaplıklarda daha hızlı açılış ve daha az bellek kullanımı.</li><li>More reliable index: records and tags are kept when a disk is not connected.</li><li>More accurate search: Turkish suffixes, numbered file names and exact phrases.</li><li>Duplicates is now in the sidebar and menu (⇧⌘D); select all with ⌘A.</li><li>Faster launch and lower memory use with large libraries.</li></ul>]]></description>
+      <enclosure url="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.3/NinoImageSearch-1.0.3.zip" type="application/octet-stream" sparkle:edSignature="rD4/TrYHka7DHq+dacurI++WMq5Otaanw9xhK/jOEJv74dXjVJRTdDuJgjseXdlexO5Hxsaxwj6dxYDV8RcpCQ==" length="188543860" />
+    </item>
+    <item>
       <title>Sürüm 1.0.2</title>
       <pubDate>Wed, 02 Dec 2026 17:42:52 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
