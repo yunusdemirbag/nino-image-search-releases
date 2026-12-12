@@ -4,6 +4,15 @@
     <title>Nino Image Search</title>
     <language>tr</language>
     <item>
+      <title>Sürüm 1.0.4</title>
+      <pubDate>Sat, 12 Dec 2026 04:14:03 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Tarama sürerken sağ tık menüsü ve Birlikte Aç artık kapanmıyor; uygulamayı rahatça seçebilirsiniz.</li><li>Menü açıkken arka plandaki dizin yenilemesi menünün kapanmasını bekler; tarama durmaz.</li><li>The context menu and Open With no longer close while a scan is running.</li><li>Background index refreshes wait until the menu is closed; scanning continues.</li></ul>]]></description>
+      <enclosure url="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.4/NinoImageSearch-1.0.4.zip" type="application/octet-stream" sparkle:edSignature="Z8rMabwUxLNX9f8UCI/aGFgHwP6+LCi4svit+NLrqS1soJokyFC5UYlIoyaN6+55lsEqxjLtOpuGCpkJ/XOoDQ==" length="188558801" />
+    </item>
+    <item>
       <title>Sürüm 1.0.3</title>
       <pubDate>Sat, 05 Dec 2026 20:45:16 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
