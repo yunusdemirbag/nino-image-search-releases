@@ -14,7 +14,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yunusdemirbag/nino-image-search-releases/releases/latest/download/NinoImageSearch.dmg"><img src="screenshots/indir.svg" width="300" alt="İndir · Download"></a>
+  <a href="https://github.com/yunusdemirbag/nino-image-search-releases/releases/latest/download/NinoImageSearch.dmg"><img src="screenshots/indir.svg" width="300" alt="İndir · Download"></a><br>
+  <sub>Mac</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.4/NinoImageSearch-1.0.4-Windows-Setup.exe"><b>Windows için indir · Download for Windows</b></a><br>
+  <sub>Windows 10/11 (64 bit) · 698 MB · <a href="#windows-tr">Kurulum</a> · <a href="#windows-en">Install</a></sub>
 </p>
 
 <p align="center">
@@ -38,6 +44,17 @@
 | **3** | Uygulamayı açın. macOS bir uyarı gösterirse **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidip *Nino Image Search* için **Yine de Aç**'a tıklayın (yalnızca ilk açılışta). |
 
 Ardından **Ekle** düğmesiyle görsellerinizin bulunduğu klasörü veya diski seçin; tarama kendiliğinden başlar.
+
+<a id="windows-tr"></a>
+### Windows'ta kurulum (ilk sürüm)
+
+1. [Windows kurulum dosyasını](https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.4/NinoImageSearch-1.0.4-Windows-Setup.exe) indirip çalıştırın.
+2. Dosya henüz imzalı olmadığı için Windows uyarı gösterebilir: **Ek bilgi → Yine de çalıştır**.
+3. **Klasör ekle** ile görsellerinizin bulunduğu klasörü seçin.
+
+Windows sürümünde yazıyla, renkle ve görselle arama ile sağ tık menüsü (*Birlikte Aç* dahil) vardır.
+Büyük görüntüleyici, etiket düzenleme, otomatik güncelleme ve HEIC, RAW, AVIF desteği henüz yoktur.
+Aşağıdaki özellik listesi ve ekran görüntüleri Mac sürümüne aittir.
 
 ### Nedir?
 
@@ -82,6 +99,17 @@ Görselleriniz bilgisayarınızdan hiçbir yere gönderilmez; tüm analiz Mac'in
 | **3** | Open the app. If macOS shows a warning, go to **System Settings → Privacy & Security** and click **Open Anyway** for *Nino Image Search* (first launch only). |
 
 Then click **Add** and choose the folder or drive that contains your images; scanning starts automatically.
+
+<a id="windows-en"></a>
+### Install on Windows (first release)
+
+1. Download and run the [Windows installer](https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.4/NinoImageSearch-1.0.4-Windows-Setup.exe).
+2. The file is not signed yet, so Windows may show a warning: **More info → Run anyway**.
+3. Click **Add folder** and choose the folder that contains your images.
+
+The Windows version has text, color and image search, and a right-click menu (including *Open With*).
+It does not have the large viewer, tag editing, automatic updates or HEIC, RAW, AVIF support yet.
+The feature list and screenshots below are for the Mac version.
 
 ### What is it?
 
