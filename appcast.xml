@@ -4,6 +4,15 @@
     <title>Nino Image Search</title>
     <language>tr</language>
     <item>
+      <title>Sürüm 1.0.5</title>
+      <pubDate>Sun, 27 Dec 2026 10:58:11 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Açılışta diskler baştan taranmaz; yalnızca yeni ve değişen görseller işlenir.</li><li>Tüm diskler taranabilir; kurulumda dizinin nereye kaydedileceği sorulur.</li><li>Kelimeyle arama yaklaşık 5 kat hızlandı.</li><li>Uzun taramalarda bellek birikmesi ve yavaşlama giderildi.</li><li>Uygulama penceresi açılmadan arama yapılabilir (ara komutu).</li><li>Kopya temizliği ve disk değişiminde ek veri korumaları eklendi.</li><li>Faster launch: only new and changed images are processed.</li><li>All disks can be scanned, and setup asks where to keep the index.</li><li>Text search is about 5 times faster, and long scans no longer build up memory.</li><li>Search from the command line without opening the window.</li></ul>]]></description>
+      <enclosure url="https://github.com/yunusdemirbag/nino-image-search-releases/releases/download/v1.0.5/NinoImageSearch-1.0.5.zip" type="application/octet-stream" sparkle:edSignature="yGms6tlMEcS5AaYyGC3XY1B8VcoMmShVAWk2CdINk8wIKEKo705xBUVWl5yMBjRkNTrXMNHzMMJ4yEkEOr/zDQ==" length="188919017" />
+    </item>
+    <item>
       <title>Sürüm 1.0.4</title>
       <pubDate>Sat, 12 Dec 2026 04:14:03 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
